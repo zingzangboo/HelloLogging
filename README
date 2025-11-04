@@ -1,0 +1,1 @@
+Example of configuring Log4J2 to log to standard error in JSON-lines format, ie a succession of newline-terminated JSON objects.
